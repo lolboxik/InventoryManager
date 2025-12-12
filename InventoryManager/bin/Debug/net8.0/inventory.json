@@ -1,0 +1,16 @@
+{
+  "MaxWeight": 100,
+  "CurrentId": 1,
+  "Items": [
+    {
+      "Id": 0,
+      "Name": "awdawd",
+      "Weight": 2,
+      "Type": "weapon",
+      "Details": {
+        "damage": 2,
+        "weapon_type": "sword"
+      }
+    }
+  ]
+}

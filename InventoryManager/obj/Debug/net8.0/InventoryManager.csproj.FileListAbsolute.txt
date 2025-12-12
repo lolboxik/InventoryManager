@@ -1,0 +1,14 @@
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\bin\Debug\net8.0\InventoryManager.exe
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\bin\Debug\net8.0\InventoryManager.deps.json
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\bin\Debug\net8.0\InventoryManager.runtimeconfig.json
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\bin\Debug\net8.0\InventoryManager.dll
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\bin\Debug\net8.0\InventoryManager.pdb
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\obj\Debug\net8.0\InventoryManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\obj\Debug\net8.0\InventoryManager.AssemblyInfoInputs.cache
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\obj\Debug\net8.0\InventoryManager.AssemblyInfo.cs
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\obj\Debug\net8.0\InventoryManager.csproj.CoreCompileInputs.cache
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\obj\Debug\net8.0\InventoryManager.dll
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\obj\Debug\net8.0\refint\InventoryManager.dll
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\obj\Debug\net8.0\InventoryManager.pdb
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\obj\Debug\net8.0\InventoryManager.genruntimeconfig.cache
+C:\Users\lolboxik\source\repos\InventoryManager\InventoryManager\obj\Debug\net8.0\ref\InventoryManager.dll
